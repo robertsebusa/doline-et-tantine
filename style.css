@@ -1,0 +1,269 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: blanchedalmond;
+    color: blueviolet;
+}
+
+/* HEADER */
+header {
+    background: blueviolet;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+}
+
+.logo h1 {
+    font-size: 23px;
+}
+
+.logo span {
+    color: burlywood;
+}
+
+.logo p {
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+/* MENU */
+.menu {
+    list-style: none;
+    display: flex;
+}
+
+.menu li {
+    position: relative;
+}
+
+.menu li a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.menu li a:hover {
+    background: violet;
+    color: black
+}
+
+/* SOUS-MENU */
+.submenu {
+    display: none;
+    position: absolute;
+    background: #102a43;
+    min-width: 200px;
+    list-style: none;
+    top: 100%;
+    left: 0;
+    z-index: 10;
+}
+
+.submenu li a {
+    padding: 12px;
+    border-bottom: 1px solid #34516b;
+}
+
+.menu li:hover .submenu {
+    display: block;
+}
+
+/* LOGIN BUTTON */
+.login-btn {
+    background: #ff9f1c;
+    color: #102a43;
+    padding: 12px 22px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.login-btn:hover {
+    background: white;
+}
+
+/* ACCUEIL */
+.hero {
+    min-height: 450px;
+    background: url(pc.png);
+    display: flex;
+    align-items: center;
+    padding: 50px 8%;
+    color: white;
+}
+
+.hero-content h2 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    max-width: 600px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.main-btn {
+    background: #ff9f1c;
+    color: #102a43;
+    padding: 15px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* SECTIONS */
+section {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+section h2 {
+    color: #102a43;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.about p,
+.prices p {
+    line-height: 1.8;
+    max-width: 800px;
+    margin: auto;
+}
+
+/* CARDS */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    width: 280px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card h3 {
+    color: #ff9f1c;
+    margin-bottom: 15px;
+}
+
+.card p {
+    line-height: 1.6;
+}
+
+/* TARIFS */
+.prices {
+    background: #eaf0f5;
+}
+
+.price-box {
+    display: inline-block;
+    background: white;
+    padding: 25px;
+    margin: 15px;
+    border-radius: 8px;
+    min-width: 230px;
+}
+
+.price-box h3 {
+    color: #ff9f1c;
+    margin-bottom: 10px;
+}
+
+/* CONTACT */
+.contact {
+    background: white;
+    line-height: 2;
+}
+
+/* FOOTER */
+footer {
+    background: #102a43;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+
+
+/* RESPONSIVE */
+@media screen and (max-width: 900px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .menu li a {
+        padding: 10px;
+    }
+
+    .hero-content h2 {
+        font-size: 30px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+
+    .menu {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .menu li {
+        text-align: center;
+    }
+
+    .submenu {
+        position: static;
+        width: 100%;
+    }
+
+    .hero {
+        min-height: 350px;
+        padding: 35px 6%;
+    }
+
+    .hero-content h2 {
+        font-size: 26px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+    }
+
+    section {
+        padding: 45px 5%;
+    }
+}
